@@ -39,14 +39,17 @@ pip install "livecut-cli[download] @ git+https://github.com/robson-melo-dev/live
 ### Com o Claude Code (recomendado)
 
 ```bash
-git clone https://github.com/robson-melo-dev/livecut && bash livecut/scripts/install-skill.sh
+claude plugin marketplace add robson-melo-dev/livecut
+claude plugin install livecut@livecut
 ```
+
+(Ou copie a skill manualmente: `git clone https://github.com/robson-melo-dev/livecut && bash livecut/scripts/install-skill.sh`.)
 
 Depois é só pedir:
 
 > faça 5 shorts e 1 corte longo de `~/videos/episodio-12.mp4`
 
-O idioma é detectado automaticamente (use `--lang pt` para forçar). As regras de retenção usadas para escolher os trechos estão em [`skill/SKILL.md`](skill/SKILL.md).
+O idioma é detectado automaticamente (use `--lang pt` para forçar). As regras de retenção usadas para escolher os trechos estão em [`SKILL.md`](plugin/skills/livecut/SKILL.md).
 
 ## Uso (CLI)
 

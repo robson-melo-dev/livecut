@@ -64,14 +64,17 @@ Whisper and segmentation models download on first run.
 ### With Claude Code (recommended)
 
 ```bash
-git clone https://github.com/robson-melo-dev/livecut && bash livecut/scripts/install-skill.sh
+claude plugin marketplace add robson-melo-dev/livecut
+claude plugin install livecut@livecut
 ```
+
+(Or copy the skill manually: `git clone https://github.com/robson-melo-dev/livecut && bash livecut/scripts/install-skill.sh`.)
 
 Then just ask:
 
 > make 5 shorts and 1 long cut from `~/videos/episode-12.mp4`
 
-Claude reads the transcript cheaply (`outline`, `lines`, `probe`), picks moments using the retention rules in [`skill/SKILL.md`](skill/SKILL.md), writes the edit scripts, renders and checks the output.
+Claude reads the transcript cheaply (`outline`, `lines`, `probe`), picks moments using the retention rules in [`SKILL.md`](plugin/skills/livecut/SKILL.md), writes the edit scripts, renders and checks the output.
 
 ## Usage (CLI)
 

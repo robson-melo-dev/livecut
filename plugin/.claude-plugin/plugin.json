@@ -1,0 +1,13 @@
+{
+  "name": "livecut",
+  "version": "0.1.0",
+  "description": "Turn long videos (lives, podcasts) into vertical shorts and long cuts: Claude reads the transcript, picks moments with retention rules and drives the local livecut CLI (Whisper captions, face reframing, thumbnails, chapters). Requires the livecut CLI (see the README).",
+  "author": {
+    "name": "Robson Melo de Souza",
+    "url": "https://github.com/robson-melo-dev"
+  },
+  "homepage": "https://github.com/robson-melo-dev/livecut",
+  "repository": "https://github.com/robson-melo-dev/livecut",
+  "license": "MIT",
+  "keywords": ["video", "shorts", "clips", "whisper", "captions", "podcast"]
+}

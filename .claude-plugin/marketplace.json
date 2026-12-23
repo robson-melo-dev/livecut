@@ -1,0 +1,15 @@
+{
+  "name": "livecut",
+  "description": "Local shorts and long cuts from long videos, driven by Claude Code.",
+  "owner": {
+    "name": "Robson Melo de Souza",
+    "url": "https://github.com/robson-melo-dev"
+  },
+  "plugins": [
+    {
+      "name": "livecut",
+      "source": "./plugin",
+      "description": "Claude picks the best moments of a long video and renders shorts and long cuts locally with the livecut CLI."
+    }
+  ]
+}

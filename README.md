@@ -13,8 +13,10 @@
   <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/lang-pt--BR-009C3B" alt="Português"></a>
 </p>
 
-<!-- DEMO: replace with a 10–20 s GIF/MP4: long video → shorts grid → one short playing -->
-<p align="center"><em>Demo video coming soon.</em></p>
+<p align="center">
+  <img src="docs/demo.gif" alt="livecut demo: a 17-minute 16:9 interview on the left; on the right, the generated vertical short with hook, context card, face reframing and word-by-word captions" width="100%">
+  <br><sub>A 17-minute interview → 2 shorts, rendered on a laptop CPU. Source: <a href="https://commons.wikimedia.org/wiki/File:Ward_Cunningham,_Inventor_of_the_Wiki.webm">“Ward Cunningham, Inventor of the Wiki”</a> by Vgrigas, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. The demo GIF is shared under the same license. <a href="examples/demo-ward-cunningham">Reproduce it</a>.</sub>
+</p>
 
 ---
 
@@ -104,7 +106,8 @@ out/                 shorts/, long/ (+ .srt), thumbnails/, PUBLISH.md
 
 ## Roadmap
 
-- [ ] Demo video and sample project
+- [x] Demo and reproducible sample project
+- [ ] Long-cut demo
 - [ ] PyPI release (`pip install livecut-cli`)
 - [ ] GPU acceleration flag
 - [ ] More caption styles and fonts

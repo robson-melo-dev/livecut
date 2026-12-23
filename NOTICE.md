@@ -10,3 +10,4 @@ livecut's own code is MIT licensed. It bundles or downloads the following third-
 | Whisper models | downloaded at runtime by faster-whisper | MIT — https://github.com/SYSTRAN/faster-whisper |
 | u2net human segmentation | downloaded at runtime by rembg | See https://github.com/danielgatis/rembg |
 | ffmpeg | bundled by imageio-ffmpeg | LGPL/GPL — https://github.com/imageio/imageio-ffmpeg |
+| Demo GIF | `docs/demo.gif` | Derived from "Ward Cunningham, Inventor of the Wiki" by Vgrigas (Wikimedia Commons), CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/. The GIF is shared under CC BY-SA 3.0. |

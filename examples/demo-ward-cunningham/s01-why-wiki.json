@@ -1,0 +1,4 @@
+{"id": "s01-why-wiki", "type": "short", "hook": "WHY IT'S CALLED \"WIKI\"",
+ "segments": [{"near": [597, 646], "from": "It was my first Hawaiian word", "to": "here's a system called quick"}],
+ "callouts": [{"near": 606, "say": "wiki is a Hawaiian word", "title": "WIKI = QUICK", "sub": "Hawaiian word", "dur": 4}],
+ "publish": {"title": "Why it's called \"wiki\" (from the inventor himself)"}}

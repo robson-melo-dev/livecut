@@ -9,6 +9,11 @@
   <a href="README.md">English</a> · <strong>Português</strong>
 </p>
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Demo do livecut: entrevista original 16:9 à esquerda e o short vertical gerado, com gancho, card e legendas palavra a palavra, à direita" width="100%">
+  <br><sub>Entrevista de 17 minutos → 2 shorts, renderizados na CPU de um notebook. Fonte: <a href="https://commons.wikimedia.org/wiki/File:Ward_Cunningham,_Inventor_of_the_Wiki.webm">“Ward Cunningham, Inventor of the Wiki”</a>, de Vgrigas, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pt_BR">CC BY-SA 3.0</a>. O GIF da demo segue a mesma licença.</sub>
+</p>
+
 ---
 
 Ferramentas de cortes com IA cobram mensalidade, sobem seus vídeos para servidores de terceiros e decidem por você o que é "viral". O **livecut** roda na sua máquina: o Whisper transcreve localmente, as escolhas editoriais ficam em arquivos JSON simples que você (ou o Claude Code) escreve, e o CLI renderiza tudo.

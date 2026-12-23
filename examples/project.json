@@ -1,0 +1,12 @@
+{
+ "source": "/path/to/my-podcast-episode-12.mp4",
+ "title": "my-podcast-episode-12",
+ "duration": 5420.0,
+ "fps": 30.0,
+ "width": 1920,
+ "height": 1080,
+ "lang": "en",
+ "names": ["Alex Rivera", "Deep Work Podcast", "Kubernetes", "OKR"],
+ "fix": {"kubernets": "Kubernetes", "okay are": "OKR"},
+ "credit": "Full episode: https://youtube.com/watch?v=<id>"
+}

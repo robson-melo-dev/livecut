@@ -1,0 +1,12 @@
+{
+ "id": "s01-sleep-debt",
+ "type": "short",
+ "hook": "YOU CAN'T CATCH UP ON SLEEP",
+ "segments": [
+  {"near": [1210, 1262], "from": "the weekend doesn't pay back", "to": "and that's the real cost"}
+ ],
+ "callouts": [
+  {"near": 1240, "say": "sleep debt", "title": "SLEEP DEBT", "sub": "hours of sleep you owe your body", "dur": 4}
+ ],
+ "publish": {"title": "You can't catch up on sleep on weekends"}
+}

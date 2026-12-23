@@ -1,0 +1,27 @@
+{
+ "id": "L1-deep-work-system",
+ "type": "long",
+ "teaser": true,
+ "title": "The 4-hour\ndeep work system",
+ "segments": [
+  {"near": [2410, 2422], "from": "four hours is the ceiling", "to": "nobody does more than that"},
+  {"near": [2105, 2890], "from": "so here's how I plan", "to": "that's the whole system"}
+ ],
+ "callouts": [
+  {"near": 2150, "say": "time blocking", "title": "TIME BLOCKING", "sub": "every hour of the day gets a job", "dur": 4.5}
+ ],
+ "chapters": [
+  [2300, "the morning block", "The morning block"],
+  [2620, "what about meetings", "What about meetings?"]
+ ],
+ "thumbs": [
+  {"at": 2412.0, "l1": "4 HOURS", "l2": "MAX", "tag": "DEEP WORK", "theme": "yellow"},
+  {"at": 2655.5, "l1": "NO", "l2": "MEETINGS", "tag": "SYSTEM", "theme": "blue"}
+ ],
+ "publish": {
+  "title": "The 4-hour deep work system (and why more doesn't work)",
+  "alt": "Why 4 hours of deep work is the real limit",
+  "description": "How to plan deep work blocks, protect them from meetings and stop at the right time.",
+  "tags": "#productivity #deepwork #focus"
+ }
+}

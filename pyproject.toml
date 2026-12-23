@@ -1,0 +1,43 @@
+[project]
+name = "livecut-cli"
+version = "0.1.0"
+description = "Turn long videos (lives, podcasts) into vertical shorts and long cuts with word-by-word captions, face reframing, thumbnails and chapters. 100% local, no API."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Robson Melo de Souza" }]
+requires-python = ">=3.10"
+keywords = ["shorts", "clips", "whisper", "video", "captions", "claude-code", "podcast"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "faster-whisper>=1.1",
+    "imageio-ffmpeg>=0.5",
+    "opencv-python-headless>=4.8,<5",
+    "numpy",
+    "pillow>=10",
+    "rembg[cpu]>=2.0.50",
+]
+
+[project.optional-dependencies]
+download = ["yt-dlp"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/robson-melo-dev/livecut"
+Sponsor = "https://github.com/sponsors/robson-melo-dev"
+
+[project.scripts]
+livecut = "livecut.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["livecut*"]
+
+[tool.setuptools.package-data]
+livecut = ["assets/*", "assets/fonts/*"]
